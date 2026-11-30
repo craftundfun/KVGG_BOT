@@ -2,7 +2,7 @@ mysql-connector-python>=9.7.0
 requests>=2.34.2
 mutagen>=1.47.0
 nest-asyncio
-httpx>=0.28.1
+httpx>=0.29.0
 gTTS>=2.5.4
 python-dateutil>=2.9.0.post0
 discord.py>=2.3.2
