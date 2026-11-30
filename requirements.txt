@@ -1,6 +1,6 @@
 mysql-connector-python>=9.7.0
 requests>=2.34.2
-mutagen>=1.47.0
+mutagen>=1.48.1
 nest-asyncio
 httpx>=0.28.1
 gTTS>=2.5.4
