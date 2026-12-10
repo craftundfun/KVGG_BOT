@@ -7,7 +7,7 @@ gTTS
 python-dateutil
 discord.py
 discord.py[voice]
-davey>=0.1.7,<0.2.0
+davey>=0.2.0,<0.3.0
 levenshtein
 matplotlib
 fastapi==0.110.1
